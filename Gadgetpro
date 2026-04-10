@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gadget Pro (Ke) Limited</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f7fa; }
+    header { background: #0b5ed7; color: white; padding: 20px; text-align: center; }
+    nav { background: #222; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    .hero { padding: 50px; text-align: center; background: white; }
+    .hero h1 { font-size: 40px; }
+    .section { padding: 40px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    footer { background: #222; color: white; text-align: center; padding: 20px; }
+  </style>
+</head>
+<body>
+
+<header style="display:flex; align-items:center; gap:15px; justify-content:center; flex-direction:column;">
+  <img src="logo.png" alt="Gadget Pro Logo" style="width:120px; height:auto;">
+  <h1>Gadget Pro (Ke) Limited</h1>
+  <p>Innovative Tech Solutions</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#services">Services</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Your Trusted Tech Partner</h1>
+  <p>We provide cutting-edge gadgets and IT solutions in Kenya.</p>
+</section>
+
+<section class="section" id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Gadget Sales</h3>
+      <p>Latest smartphones, laptops, and accessories.</p>
+    </div>
+    <div class="card">
+      <h3>Repairs</h3>
+      <p>Professional repair services for all devices.</p>
+    </div>
+    <div class="card">
+      <h3>IT Solutions</h3>
+      <p>Networking, software, and business tech solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Us</h2>
+  <p>Gadget Pro (Ke) Limited is a technology company dedicated to providing high-quality gadgets and IT services to individuals and businesses across Kenya.</p>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p>Phone: +254 710 726711</p>
+  <p>Email: info@gadgetpro.co.ke</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Gadget Pro (Ke) Limited. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
